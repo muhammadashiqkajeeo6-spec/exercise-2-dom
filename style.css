@@ -1,0 +1,63 @@
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #333333;
+}
+
+#profileCard {
+    background-color: white;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+}
+
+#profileImage {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#profileName {
+    color: #333333;
+}
+
+#profileRole {
+    color: #777777;
+    font-weight: bold;
+}
+
+#profileBio {
+    color: #555555;
+    line-height: 1.5;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #217dbb;
+}
+
+/* Active status class */
+
+.active-status {
+    background-color: #d5f5e3 !important;
+    border: 2px solid #27ae60;
+}
